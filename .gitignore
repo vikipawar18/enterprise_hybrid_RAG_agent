@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+data/agent_memory.db
+data/pdfs/*.pdf
+.env
+.DS_Store

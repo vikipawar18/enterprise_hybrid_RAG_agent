@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RaisingSky Tech</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="main">
+    <header class="top-header">
+      <div class="header-brand">RaisingSky Tech</div>
+      <div class="header-right">
+        <span class="date-label" id="headerDateTime"></span>
+        <button class="btn-secondary" id="themeToggleBtn">Dark mode</button>
+        <button class="btn-secondary" id="shareBtn">Share</button>
+        <div class="dropdown" id="downloadDropdown">
+          <button class="btn-secondary" id="downloadBtn">Download ▾</button>
+          <div class="dropdown-menu" id="downloadMenu">
+            <button class="dropdown-item" data-format="pdf">Download as PDF</button>
+            <button class="dropdown-item" data-format="docx">Download as DOC</button>
+          </div>
+        </div>
+        <button class="btn-secondary" id="deleteBtn">Delete</button>
+      </div>
+    </header>
+
+    <div class="topic-bar">
+      <h1 class="topic-title" id="topicTitle">New Conversation</h1>
+    </div>
+
+    <div class="chat-area" id="chatArea"></div>
+
+    <div class="composer-wrap">
+      <div class="composer-box">
+        <input
+          type="text"
+          class="composer-input"
+          id="messageInput"
+          placeholder="Ask anything..."
+        />
+        <button class="btn-send" id="sendBtn">Send</button>
+      </div>
+    </div>
+  </main>
+
+  <div class="resizer" id="sidebarResizer" title="Drag to resize sidebar"></div>
+
+  <aside class="sidebar" id="rightSidebar">
+    <div class="brand-row">
+      <span class="brand-name">RaisingSky Tech</span>
+    </div>
+
+    <button class="btn-primary" id="newChatBtn">+ New chat</button>
+
+    <input
+      type="text"
+      class="search-input"
+      id="searchInput"
+      placeholder="Search chat history..."
+    />
+
+    <div class="section-label">Chat History</div>
+    <div class="history-list" id="historyList"></div>
+
+    <div class="upload-box">
+      <div class="section-label">Documents</div>
+      <input type="file" id="pdfFileInput" accept=".pdf" hidden />
+      <button class="btn-secondary" id="uploadPdfBtn">Upload PDF</button>
+      <div class="doc-names" id="docNames">No documents uploaded yet</div>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
